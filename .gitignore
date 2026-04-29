@@ -1,0 +1,69 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Build / temp
+*.tmp
+*.bak
+
+# Office lockfiles
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Original Word source (kept locally, not pushed)
+*.docx
+
+# Pre-sanitization originals (kept locally, never pushed)
+images/_originals/
+
+# Unused images from extraction (sanitized but not embedded in writeup)
+# Keeping them locally as forensic working copies; not shipping to repo.
+images/01-original-image-hash.png
+images/02-hex-editor-version.png
+images/03-working-copy-hash-verify.png
+images/05-mbr-partition-table-row.png
+images/08-conv-fat-start-decimal-to-hex.png
+images/10-conv-root-dir-decimal-to-hex.png
+images/12-conv-cluster3-desktop.png
+images/13-desktop-cluster-region.png
+images/14-conv-cluster4-documents.png
+images/15-documents-cluster-region.png
+images/16-conv-cluster5-downloads.png
+images/17-downloads-cluster-region.png
+images/18-conv-cluster6-music.png
+images/19-music-cluster-region.png
+images/20-conv-cluster7-pictures.png
+images/21-pictures-cluster-region.png
+images/22-conv-cluster8-public.png
+images/23-public-cluster-region.png
+images/24-conv-cluster9-templates.png
+images/25-templates-cluster-region.png
+images/26-conv-cluster10-videos.png
+images/27-videos-cluster-region.png
+images/28-conv-cluster12-desktop-bash.png
+images/30-conv-cluster13-documents-saveme.png
+images/31-documents-cluster13-region.png
+images/33-conv-cluster32-downloads-essag.png
+images/35-conv-cluster16-music-catch.png
+images/37-conv-cluster36-pictures-tulips.png
+images/40-dd-carve-aveme-jpeg.png
+images/43-dd-carve-essag-doc.png
+images/46-dd-carve-catch-mp3.png
+images/50-dd-carve-tulips-jpe.png
