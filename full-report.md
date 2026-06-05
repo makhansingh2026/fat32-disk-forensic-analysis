@@ -1,4 +1,4 @@
-# Industrial Espionage — FAT32 Disk-Image Forensic Analysis
+# Industrial Espionage  FAT32 Disk-Image Forensic Analysis
 
 > **Case ID:** 1234 · **Date of analysis:** February 16 – February 26, 2025 · **Department:** Seneca Polytechnic — SPR400 Computer Forensics
 
