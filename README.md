@@ -1,4 +1,4 @@
-# Industrial Espionage — FAT32 Disk-Image Forensic Analysis
+# Industrial Espionage  FAT32 Disk-Image Forensic Analysis
 
 A manual, hex-level forensic investigation of a single FAT32 disk image suspected of containing evidence of industrial espionage. The image is dissected without GUI forensic suites: the partition table is parsed by hand from the MBR, the BIOS Parameter Block is decoded byte-by-byte, the FAT regions are walked manually, and every cluster offset that holds a directory entry or file payload is calculated and confirmed in a hex editor before the file is carved with `dd` and verified against its true file signature. The investigation recovers five deliberately disguised or hidden artifacts, locates a password concealed past the end of the declared file system, and uses it to extract a steganographic payload from a bitmap masquerading as a JPEG.
 
